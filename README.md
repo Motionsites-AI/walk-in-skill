@@ -4,7 +4,7 @@
 
 Your customers stop scrolling past photos and start walking into your place: down the aisle, through the doors, up the tower. One scroll and they're inside.
 
-This is a free skill for Claude Code, Codex, Cursor or any coding agent, plus the six finished sites it builds from. Every site is open source, with its pictures, its films and the exact prompt that builds it.
+Six finished sites and a free skill for Claude Code, Codex, Cursor or any coding agent. Take a site as it is, or let the skill build one for your place. Everything is open source: the code, the pictures, the films and the exact prompt that builds each site.
 
 <table>
 <tr>
@@ -51,7 +51,56 @@ Scrolling rides the elevator of an alpine tower, from the lobby to the penthouse
 </tr>
 </table>
 
-## What the skill does
+## Two ways to use it
+
+### Option 1: Take one of the six sites
+
+Copy one line, paste it into Claude Code (or Codex, Cursor, any coding agent), and the whole site is on your computer with a preview open.
+
+**Bakery Tour**
+
+```
+Clone https://github.com/Motionsites-AI/bakery-tour and preview it.
+```
+
+**Gym Flythrough**
+
+```
+Clone https://github.com/Motionsites-AI/gym-flythrough and preview it.
+```
+
+**Ghost Gallery**
+
+```
+Clone https://github.com/Motionsites-AI/ghost-gallery and preview it.
+```
+
+**Chaverse Tea House**
+
+```
+Clone https://github.com/Motionsites-AI/chaverse-tea-house and preview it.
+```
+
+**Barbershop Walk-In**
+
+```
+Clone https://github.com/Motionsites-AI/barbershop-walk-in and preview it.
+```
+
+**Alpine Tower Ride**
+
+```
+Clone https://github.com/Motionsites-AI/alpine-tower-ride and preview it.
+```
+
+Then just tell it what to change:
+
+- *"Make it my barbershop, Kings & Co, in Austin. Change the prices to mine."*
+- *"Swap the film for my own video: walk.mp4 in my Downloads."*
+
+Every site is one HTML file, so you can also open it and edit it by hand.
+
+### Option 2: Let the skill build yours
 
 Ask your agent for a site for your shop, cafe, gym, salon, hotel or showroom, and it will:
 
@@ -61,45 +110,39 @@ Ask your agent for a site for your shop, cafe, gym, salon, hotel or showroom, an
 4. **Build it** with the same scroll engine the six sites use, so the film follows the scroll frame by frame, forwards and back.
 5. **Check it like a visitor,** then tell you what to swap in.
 
-## Install
+#### Install
 
-### Claude Code
+**Claude Code**
+
 ```
 /plugin marketplace add Motionsites-AI/walk-in-skill
 /plugin install walk-in@walk-in-skill
 ```
 No GitHub SSH key? Use `/plugin marketplace add https://github.com/Motionsites-AI/walk-in-skill.git` instead.
 
-### Claude.ai and Claude desktop
+**Claude.ai and Claude desktop**
+
 1. Download **`walk-in.zip`** from the [latest release](../../releases/latest).
 2. In Claude, open **Customize → Skills → + → Create skill → Upload a skill**, choose the zip, and switch the skill on.
 
-### Codex, Cursor or any other agent
+**Codex, Cursor or any other agent**
+
 Tell it:
 
 > Read https://github.com/Motionsites-AI/walk-in-skill/blob/main/plugins/walk-in/skills/walk-in/SKILL.md and follow it. Then build a walk-in website for my [place].
 
-### By hand
+**By hand**
+
 Copy `plugins/walk-in/skills/walk-in` into `~/.claude/skills/`.
 
-## Try it
+#### Try it
 
 - *"Build a walk-in website for my barbershop, Kings & Co. People should be able to book a cut."*
 - *"Make a site for our climbing gym where you fly through the hall and see the membership plans."*
 - *"I have a 10 second video walking into my cafe. Turn it into a website you scroll through."*
 - *"A site for a new apartment tower: ride up from the lobby to the rooftop."*
 
-## Just want one of the six sites?
-
-Each has its own repository. Open its **Code** link above, or:
-
-```bash
-git clone https://github.com/Motionsites-AI/barbershop-walk-in.git
-cd barbershop-walk-in
-python3 -m http.server 8000
-```
-
-Then open http://localhost:8000.
+## All six repositories
 
 | Site | Repository |
 |---|---|

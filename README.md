@@ -1,19 +1,21 @@
-# Walk-in websites
+# Walk-In Skill
 
-Six websites you walk into: a bakery, a gym, a haunted gallery, a Japanese tea house, a barbershop and an alpine tower. Your customers stop scrolling past photos and start walking into your place.
+**Make your AI agent build websites people walk into.**
 
-Each one is a single HTML file with its pictures, its films and the prompt that builds it. Free and open source.
+Your customers stop scrolling past photos and start walking into your place: down the aisle, through the doors, up the tower. One scroll and they're inside.
+
+This is a free skill for Claude Code, Codex, Cursor or any coding agent, plus the six finished sites it builds from. Every site is open source, with its pictures, its films and the exact prompt that builds it.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://motionsites.ai/design/bakery-tour"><img src="docs/bakery-tour.jpg" alt="Bakery Tour: an isometric cutaway of a Paris bakery with a counter, ovens and switches"></a>
+<a href="https://motionsites.ai/design/bakery-tour"><img src="docs/bakery-tour.webp" alt="Bakery Tour: a walk through a Paris bakery with a counter, ovens and switches"></a>
 <h3>Bakery Tour</h3>
-Walk through a Paris bakery in 3D. Flip the light and oven switches, follow the minimap and fill a croissant box.<br><br>
+Walk through a Paris bakery. Flip the light and oven switches, follow the minimap and fill a croissant box.<br><br>
 <a href="https://motionsites.ai/design/bakery-tour">See it live</a> · <a href="https://github.com/Motionsites-AI/bakery-tour">Code</a> · <a href="https://github.com/Motionsites-AI/bakery-tour/blob/main/PROMPT.md">Prompt</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://motionsites.ai/design/gym-flythrough"><img src="docs/gym-flythrough.jpg" alt="Gym Flythrough: a dark copper gym aisle with a timber ceiling and copper strip lights"></a>
+<a href="https://motionsites.ai/design/gym-flythrough"><img src="docs/gym-flythrough.webp" alt="Gym Flythrough: a camera flying down a dark copper gym"></a>
 <h3>Gym Flythrough</h3>
 Scrolling flies a camera down the gym floor, past the plan cards and up to an overhead view of the whole gym.<br><br>
 <a href="https://motionsites.ai/design/gym-flythrough">See it live</a> · <a href="https://github.com/Motionsites-AI/gym-flythrough">Code</a> · <a href="https://github.com/Motionsites-AI/gym-flythrough/blob/main/PROMPT.md">Prompt</a>
@@ -21,13 +23,13 @@ Scrolling flies a camera down the gym floor, past the plan cards and up to an ov
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://motionsites.ai/design/print-gallery"><img src="docs/ghost-gallery.jpg" alt="Ghost Gallery: a curved candle-lit gallery hall of ghost paintings"></a>
+<a href="https://motionsites.ai/design/print-gallery"><img src="docs/ghost-gallery.webp" alt="Ghost Gallery: a walk along a curved candle-lit gallery of ghost paintings"></a>
 <h3>Ghost Gallery</h3>
 Walk a curved, candle-lit hall of ghost paintings. Open a print, pick its options and add it to the bag.<br><br>
 <a href="https://motionsites.ai/design/print-gallery">See it live</a> · <a href="https://github.com/Motionsites-AI/ghost-gallery">Code</a> · <a href="https://github.com/Motionsites-AI/ghost-gallery/blob/main/PROMPT.md">Prompt</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://motionsites.ai/design/tea-house"><img src="docs/chaverse-tea-house.jpg" alt="Chaverse Tea House: a bowl of matcha in front of a gold sun, red sky and ink mountains"></a>
+<a href="https://motionsites.ai/design/tea-house"><img src="docs/chaverse-tea-house.webp" alt="Chaverse Tea House: a tea house site with a bowl of matcha, a gold sun and falling petals"></a>
 <h3>Chaverse Tea House</h3>
 A short film walks down a lantern-lit lane into a Japanese tea house, then six teas switch with an ink-brush sweep.<br><br>
 <a href="https://motionsites.ai/design/tea-house">See it live</a> · <a href="https://github.com/Motionsites-AI/chaverse-tea-house">Code</a> · <a href="https://github.com/Motionsites-AI/chaverse-tea-house/blob/main/PROMPT.md">Prompt</a>
@@ -35,13 +37,13 @@ A short film walks down a lantern-lit lane into a Japanese tea house, then six t
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://motionsites.ai/design/barbershop-walk-in"><img src="docs/barbershop-walk-in.jpg" alt="Barbershop Walk-In: the night street front of a barbershop with open brass doors"></a>
+<a href="https://motionsites.ai/design/barbershop-walk-in"><img src="docs/barbershop-walk-in.webp" alt="Barbershop Walk-In: a walk from the street into a barbershop, up to the barber's chair"></a>
 <h3>Barbershop Walk-In</h3>
 Scrolling walks you from the night street, through the brass doors and down the aisle to the barber's chair.<br><br>
 <a href="https://motionsites.ai/design/barbershop-walk-in">See it live</a> · <a href="https://github.com/Motionsites-AI/barbershop-walk-in">Code</a> · <a href="https://github.com/Motionsites-AI/barbershop-walk-in/blob/main/PROMPT.md">Prompt</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://motionsites.ai/design/alpine-tower-ride"><img src="docs/alpine-tower-ride.jpg" alt="Alpine Tower Ride: a slim glass-and-timber tower at dusk among snowy pines"></a>
+<a href="https://motionsites.ai/design/alpine-tower-ride"><img src="docs/alpine-tower-ride.webp" alt="Alpine Tower Ride: an elevator ride up a glass-and-timber alpine tower"></a>
 <h3>Alpine Tower Ride</h3>
 Scrolling rides the elevator of an alpine tower, from the lobby to the penthouse and the rooftop pool.<br><br>
 <a href="https://motionsites.ai/design/alpine-tower-ride">See it live</a> · <a href="https://github.com/Motionsites-AI/alpine-tower-ride">Code</a> · <a href="https://github.com/Motionsites-AI/alpine-tower-ride/blob/main/PROMPT.md">Prompt</a>
@@ -49,27 +51,55 @@ Scrolling rides the elevator of an alpine tower, from the lobby to the penthouse
 </tr>
 </table>
 
-## Run one
+## What the skill does
 
-Pick a site above, open its **Code** link and follow the three lines in its README. For example:
+Ask your agent for a site for your shop, cafe, gym, salon, hotel or showroom, and it will:
+
+1. **Pick the right walk** out of the six above for your kind of place.
+2. **Plan your walk** stop by stop: where it starts, what you pass, where it ends, and the button waiting there.
+3. **Sort out the film.** It uses your own walk-through video, tells you exactly which pictures and clips to make, or builds with stand-in footage so you see a working site today.
+4. **Build it** with the same scroll engine the six sites use, so the film follows the scroll frame by frame, forwards and back.
+5. **Check it like a visitor,** then tell you what to swap in.
+
+## Install
+
+### Claude Code
+```
+/plugin marketplace add Motionsites-AI/walk-in-skill
+/plugin install walk-in@walk-in-skill
+```
+No GitHub SSH key? Use `/plugin marketplace add https://github.com/Motionsites-AI/walk-in-skill.git` instead.
+
+### Claude.ai and Claude desktop
+1. Download **`walk-in.zip`** from the [latest release](../../releases/latest).
+2. In Claude, open **Customize → Skills → + → Create skill → Upload a skill**, choose the zip, and switch the skill on.
+
+### Codex, Cursor or any other agent
+Tell it:
+
+> Read https://github.com/Motionsites-AI/walk-in-skill/blob/main/plugins/walk-in/skills/walk-in/SKILL.md and follow it. Then build a walk-in website for my [place].
+
+### By hand
+Copy `plugins/walk-in/skills/walk-in` into `~/.claude/skills/`.
+
+## Try it
+
+- *"Build a walk-in website for my barbershop, Kings & Co. People should be able to book a cut."*
+- *"Make a site for our climbing gym where you fly through the hall and see the membership plans."*
+- *"I have a 10 second video walking into my cafe. Turn it into a website you scroll through."*
+- *"A site for a new apartment tower: ride up from the lobby to the rooftop."*
+
+## Just want one of the six sites?
+
+Each has its own repository. Open its **Code** link above, or:
 
 ```bash
-git clone https://github.com/Motionsites-AI/bakery-tour.git
-cd bakery-tour
+git clone https://github.com/Motionsites-AI/barbershop-walk-in.git
+cd barbershop-walk-in
 python3 -m http.server 8000
 ```
 
 Then open http://localhost:8000.
-
-## Build your own with an agent
-
-Open Claude Code, Codex, Cursor or any coding agent in an empty folder, pick a site and say:
-
-> Read https://github.com/Motionsites-AI/bakery-tour/blob/main/PROMPT.md and follow it.
-
-Swap in your own place, your own pictures and your own film, and you get the same walk-in for your business. Each site's **Prompt** link above is the file to point your agent at.
-
-## All six repositories
 
 | Site | Repository |
 |---|---|
@@ -82,8 +112,8 @@ Swap in your own place, your own pictures and your own film, and you get the sam
 
 ## More like this
 
-These are six of 1,000+ prompts, 3D sites and templates on [MotionSites](https://motionsites.ai).
+These are six of 1,000+ prompts, 3D sites and templates on [MotionSites](https://motionsites.ai/?utm_source=github&utm_medium=walk-in-skill).
 
 ## License
 
-MIT, code and pictures included. Each site carries its own copy of the license.
+MIT: the skill, the six sites, their pictures and their films. See [LICENSE](LICENSE).

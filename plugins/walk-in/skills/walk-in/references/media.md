@@ -9,7 +9,10 @@ The film decides how good the site is. There are three ways to get it, and you t
 ## A. The user has footage
 A phone walk-through works if it is one steady forward move with no cuts.
 - Trim to the best 4 to 8 seconds: start outside or at the door, end on the spot that sells the place.
-- Export H.264, 1920×1080, 25 or 30 fps, no audio. Around 100 to 200 frames is ideal; every frame is decoded in the browser, so a 30 second film is too heavy.
+- Always convert it, even if it plays fine in a video player. The scroll engine ignores the rotation tag phones write, so the film can show sideways or upside down, and HEVC (the usual phone format) only decodes in some browsers and machines. This applies the rotation and writes H.264 (`-ss` and `-t` are the trim: start and length in seconds):
+  `ffmpeg -ss 0 -i clip.mov -t 8 -vf "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30" -c:v libx264 -crf 20 -pix_fmt yuv420p -an -movflags +faststart walk.mp4`
+- Film with the phone held sideways: the command keeps only a middle band of an upright clip.
+- Around 100 to 200 frames is ideal; every frame is decoded in the browser, so a 30 second film is too heavy.
 - Export the first frame as the poster: `ffmpeg -i walk.mp4 -frames:v 1 -q:v 2 poster.jpg` (then WebP at about 1920 px wide if you can).
 - Shaky footage: ask for a retake or stabilise it first. A shaky scrub feels broken.
 - Photos of the place become the stops' stills, the story picture and the service cards.
@@ -35,7 +38,7 @@ A stand-in is from another business, so handle it honestly:
 - Keep a short credit file with the stand-in media (`assets/CREDITS.txt`: from Motionsites-AI/<reference>, MIT).
 
 ## File rules
-- Keep the film as the model or camera made it. Do not re-encode it unless the size is unusable.
+- Keep a generated film (H.264 MP4) as the model made it; do not re-encode it unless the size is unusable. Phone and camera footage is the exception: convert it once, as in A.
 - The poster must be the film's first frame, or the picture jumps when the film takes over. WebP or JPEG are both fine; keep the file name the same everywhere the code uses it.
 - Put media in `assets/` with short names (`walk.mp4`, `poster.webp`, `idle.mp4`).
 - Remote media must be served with `Access-Control-Allow-Origin: *`, because the film is fetched inside a worker. GitHub Pages does this.

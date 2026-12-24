@@ -64,7 +64,7 @@ The last stop's button has to do something real, because that is the whole point
 Anything you invented about a real business goes on the page in [square brackets] (or as an obviously sample value where a number is needed), and in a list in the hand-over.
 
 ### 7. Check it like a visitor
-Serve the folder (`python3 -m http.server 8000`), because the film is fetched by a worker and will not load from a double-clicked file. Then:
+Serve the folder (`python3 -m http.server 8000`; on Windows `python -m http.server 8000`, since `python3` there is often only the Microsoft Store shortcut), because the film is fetched by a worker and will not load from a double-clicked file. Then:
 - Scroll slowly from top to bottom and back up. The film must follow the scroll both ways with no jumps, and every label and button must come and go at its stop.
 - Before the film has decoded, the poster picture must already be on screen. No black screen. Setting the poster as the stage's CSS background as well as drawing it guarantees this.
 - Try a phone-sized window, and reduced motion.

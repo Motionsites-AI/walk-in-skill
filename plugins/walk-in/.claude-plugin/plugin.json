@@ -1,7 +1,7 @@
 {
   "name": "walk-in",
-  "description": "Build walk-in websites: a scroll walks the visitor from the street into your place. Starts from six finished open-source walk-in sites and their full build prompts, with guides for the film and the scroll engine.",
-  "version": "1.0.0",
+  "description": "Build walk-in websites: a scroll walks the visitor from the street into your place. Starts from seven finished open-source walk-in sites and their full build prompts, with guides for the film and the scroll engine.",
+  "version": "1.1.0",
   "author": {
     "name": "MotionSites",
     "url": "https://motionsites.ai"

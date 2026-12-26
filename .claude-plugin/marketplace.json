@@ -9,7 +9,7 @@
     {
       "name": "walk-in",
       "source": "./plugins/walk-in",
-      "description": "Build walk-in websites: a scroll walks the visitor from the street into your place. Six finished examples with their full build prompts.",
+      "description": "Build walk-in websites: a scroll walks the visitor from the street into your place. Seven finished examples with their full build prompts.",
       "author": {
         "name": "MotionSites"
       },

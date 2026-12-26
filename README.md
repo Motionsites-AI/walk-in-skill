@@ -4,7 +4,7 @@
 
 Your customers stop scrolling past photos and start walking into your place: down the aisle, through the doors, up the tower. One scroll and they're inside.
 
-Six finished sites and a free skill for Claude Code, Codex, Cursor or any coding agent. Take a site as it is, or let the skill build one for your place. Everything is open source: the code, the pictures, the films and the exact prompt that builds each site.
+Seven finished sites and a free skill for Claude Code, Codex, Cursor or any coding agent. Take a site as it is, or let the skill build one for your place. Everything is open source: the code, the pictures, the films and the exact prompt that builds each site.
 
 <table>
 <tr>
@@ -49,11 +49,19 @@ Scrolling rides the elevator of an alpine tower, from the lobby to the penthouse
 <a href="https://motionsites.ai/design/alpine-tower-ride">See it live</a> · <a href="https://github.com/Motionsites-AI/alpine-tower-ride">Code</a> · <a href="https://github.com/Motionsites-AI/alpine-tower-ride/blob/main/PROMPT.md">Prompt</a>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://motionsites-ai.github.io/climbing-gym/"><img src="docs/climbing-gym.webp" alt="Climbing Gym: a walk through a climbing gym with a boulder cave, a lead wall and switches"></a>
+<h3>Climbing Gym</h3>
+Open a climbing gym like a dollhouse, switch the lights and holds, then walk in wall by wall and build a day pass.<br><br>
+<a href="https://motionsites-ai.github.io/climbing-gym/">See it live</a> · <a href="https://github.com/Motionsites-AI/climbing-gym">Code</a> · <a href="https://github.com/Motionsites-AI/climbing-gym/blob/main/PROMPT.md">Prompt</a>
+</td>
+</tr>
 </table>
 
 ## Two ways to use it
 
-### Option 1: Take one of the six sites
+### Option 1: Take one of the seven sites
 
 Copy one line, paste it into Claude Code (or Codex, Cursor, any coding agent), and the whole site is on your computer with a preview open.
 
@@ -93,6 +101,12 @@ Clone https://github.com/Motionsites-AI/barbershop-walk-in and preview it.
 Clone https://github.com/Motionsites-AI/alpine-tower-ride and preview it.
 ```
 
+**Climbing Gym**
+
+```
+Clone https://github.com/Motionsites-AI/climbing-gym and preview it.
+```
+
 Then just tell it what to change:
 
 - *"Make it my barbershop, Kings & Co, in Austin. Change the prices to mine."*
@@ -104,10 +118,10 @@ Every site is one HTML file, so you can also open it and edit it by hand.
 
 Ask your agent for a site for your shop, cafe, gym, salon, hotel or showroom, and it will:
 
-1. **Pick the right walk** out of the six above for your kind of place.
+1. **Pick the right walk** out of the seven above for your kind of place.
 2. **Plan your walk** stop by stop: where it starts, what you pass, where it ends, and the button waiting there.
 3. **Sort out the film.** It uses your own walk-through video, tells you exactly which pictures and clips to make, or builds with stand-in footage so you see a working site today.
-4. **Build it** with the same scroll engine the six sites use, so the film follows the scroll frame by frame, forwards and back.
+4. **Build it** with the same scroll engine the seven sites use, so the film follows the scroll frame by frame, forwards and back.
 5. **Check it like a visitor,** then tell you what to swap in.
 
 #### Install
@@ -142,7 +156,7 @@ Copy `plugins/walk-in/skills/walk-in` into `~/.claude/skills/`.
 - *"I have a 10 second video walking into my cafe. Turn it into a website you scroll through."*
 - *"A site for a new apartment tower: ride up from the lobby to the rooftop."*
 
-## All six repositories
+## All seven repositories
 
 | Site | Repository |
 |---|---|
@@ -152,11 +166,12 @@ Copy `plugins/walk-in/skills/walk-in` into `~/.claude/skills/`.
 | Chaverse Tea House | [Motionsites-AI/chaverse-tea-house](https://github.com/Motionsites-AI/chaverse-tea-house) |
 | Barbershop Walk-In | [Motionsites-AI/barbershop-walk-in](https://github.com/Motionsites-AI/barbershop-walk-in) |
 | Alpine Tower Ride | [Motionsites-AI/alpine-tower-ride](https://github.com/Motionsites-AI/alpine-tower-ride) |
+| Climbing Gym | [Motionsites-AI/climbing-gym](https://github.com/Motionsites-AI/climbing-gym) |
 
 ## More like this
 
-These are six of 1,000+ prompts, 3D sites and templates on [MotionSites](https://motionsites.ai/?utm_source=github&utm_medium=walk-in-skill).
+These are seven of 1,000+ prompts, 3D sites and templates on [MotionSites](https://motionsites.ai/?utm_source=github&utm_medium=walk-in-skill).
 
 ## License
 
-MIT: the skill, the six sites, their pictures and their films. See [LICENSE](LICENSE).
+MIT: the skill, the seven sites, their pictures and their films. See [LICENSE](LICENSE).
